@@ -1,5 +1,7 @@
 # ASSurv · Assembly Surveillance — project decisions and recovery
 
+**Project takeover notes:** [Read online](ASSurv-takeover.md) · [Download the 10-page PDF](ASSurv-takeover.pdf). Includes a first-hour checklist, evidence tables, the rationale for the approved figures, a reporting code map, recovery checks, open questions and a prioritised task list.
+
 **Checkpoint: 19 December 2026, after preliminary release 0.6.0.** Start here if the laptop or chat history is unavailable. The [dated backup](backups/ASSurv-2026-12-19/) contains the reporting development snapshot. The repository’s ordinary source tree at the time of backup predates that work. **Recover from `source.zip`** to resume reporting development.
 
 | Need | Open |
