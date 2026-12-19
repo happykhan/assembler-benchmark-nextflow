@@ -1,0 +1,22 @@
+id	title	kind	scope	stem
+01	Assembly completeness	archived	ASSurv: 50 simulated datasets	01-outcomes/Outcomes
+04	Matched assembly outcomes	archived	ASSurv: 50 simulated datasets	04-matched/02-paired
+10	Simulated reads	published	Wick & Holt v4: 500 simulated read sets	10-simulated/Simulated
+11	Real reads	published	Wick & Holt v4: 120 real read sets	11-real/Real
+12	Runtime by sequencing platform	published	Wick & Holt v4: 120 real read sets	12-runtime/runtime
+S1C	Error-free assembly	illustrative	Fictional outcomes	S1/overview
+S1D	Outcomes by input case	illustrative	Fictional outcomes	S1/matrix
+S1E	Chromosome contiguity	illustrative	Fictional outcomes	S1/chromosome
+S1F	Plasmid contiguity	illustrative	Fictional outcomes	S1/plasmid
+S2A	Plasmid completeness by coverage	illustrative	Fictional outcomes	S2/S2A
+S2B	Plasmid contiguity by coverage	illustrative	Fictional outcomes	S2/S2B
+S3A	Agreement across thread counts	archived	Ploptimizer S3: 120 executions	S3/S3A
+S3B	Output comparison criteria	archived	Ploptimizer S3: 120 executions	S3/S3B
+S4A	Plasmid recovery by size	illustrative	Archived lengths; fictional outcomes	S4/S4A
+S4B	Plasmid recovery by read length	illustrative	Archived lengths; fictional outcomes	S4/S4B
+S5A	Linear chromosomes	illustrative	Fictional outcomes	S5/S5A
+S5B	Terminal alignment	schematic	Conceptual diagram; no measurements	S5/S5B
+S6A	Simulated read errors	illustrative	Fictional outcomes	S6/S6A
+S6B	Chromosome sequence identity	illustrative	Fictional outcomes	S6/S6B-table
+S7A	Agreement across read orders	archived	Ploptimizer S7: 48 executions	S7/S7A
+S7B	Individual executions	archived	Ploptimizer S7: 48 executions	S7/S7B
